@@ -1,0 +1,4 @@
+com.studycentre.app.test.app-androidTest-0 C:\Users\admin\OneDrive\Desktop\StudyCentre-Android-5\StudyCentre\app\build\generated\res\resValues\androidTest\debug
+com.studycentre.app.test.app-mergeDebugAndroidTestResources-1 C:\Users\admin\OneDrive\Desktop\StudyCentre-Android-5\StudyCentre\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.studycentre.app.test.app-mergeDebugAndroidTestResources-2 C:\Users\admin\OneDrive\Desktop\StudyCentre-Android-5\StudyCentre\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.studycentre.app.test.app-debugAndroidTest-3 C:\Users\admin\OneDrive\Desktop\StudyCentre-Android-5\StudyCentre\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

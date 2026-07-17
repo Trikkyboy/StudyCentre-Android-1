@@ -1,0 +1,4 @@
+#Fri Jul 17 08:34:45 IST 2026
+base.0=C\:\\Users\\admin\\OneDrive\\Desktop\\StudyCentre-Android-5\\StudyCentre\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex
